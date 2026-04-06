@@ -1,0 +1,196 @@
+body{
+  --color-primary: #009579;
+  --color-primary-dark: #007f67;
+  --color-secondary: #252c6a;
+  --color-error: #cc3333;
+  --color-success: #4bb544;
+  --color-exit: #ff0000;
+  --color-exit-dark: #a80000;
+  --border-radius: 4px;
+
+
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  font-size: 18px;
+  background: url(background.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.container{
+  width:900px;
+  max-width:900px;
+  min-height: 900px;
+  height: 85%;
+  margin: 1rem;
+  width: 100%;
+  height: 90%;
+  padding: 2rem;
+  padding-top: 0.5rem;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.2);
+  border-radius: var(--border-radius);
+  background: #ffffff;
+  font: 500 1rem 'Quicksand', sans-serif;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page__title{
+  font-size: 3rem;
+  text-align: center;
+}
+
+.account__info{
+  margin-left: auto;
+  font-weight: bold;
+  display:flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  width: 100%;
+}
+
+.button__logout{
+  width: 8rem;
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-exit);
+}
+
+.button__logout:hover{
+  background: var(--color-exit-dark);
+}
+
+.button__logout:active{
+  transform: scale(0.98);
+}
+
+.button__delete_account{
+  width: 8rem;
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-exit);
+}
+
+.button__delete_account:hover{
+  background: var(--color-exit-dark);
+}
+
+.button__delete_account:active{
+  transform: scale(0.98);
+}
+
+.button__change_password{
+  width: 10rem;
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__change_password:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__change_password:active{
+  transform: scale(0.98);
+}
+
+.button__login{
+  width: 8rem;
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__login:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__login:active{
+  transform: scale(0.98);
+}
+
+.button__signup{
+  width: 8rem;
+  min-width: 8rem;
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__signup:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__signup:active{
+  transform: scale(0.98);
+}
+
+.button__start_quiz{
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__start_quiz:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__start_quiz:active{
+  transform: scale(0.98);
+}
+
+.graph__text{
+  font-weight: bold;
+}
+
+/*font: 500 1rem 'Quicksand', sans-serif;*/
+.hidden{
+  display: none;
+}

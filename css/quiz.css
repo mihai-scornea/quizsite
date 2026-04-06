@@ -1,0 +1,237 @@
+body{
+  --color-primary: #009579;
+  --color-primary-dark: #007f67;
+  --color-secondary: #252c6a;
+  --color-error: #cc3333;
+  --color-success: #4bb544;
+  --color-exit: #ff0000;
+  --color-exit-dark: #a80000;
+  --border-radius: 4px;
+  --color-gray: #e6e6e6;
+  --color-gray-dark: #cfcfcf;
+  --color-selected: #ffbf6b;
+  --color-selected-dark:#dea65d;
+  --color-correct:#00ff55;
+  --color-correct-dark:#00c943;
+  --color-wrong:#ff0000;
+  --color-wrong-dark:#bf0000;
+
+
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  font-size: 18px;
+  background: url(background.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.container{
+  width:900px;
+  max-width:900px;
+  min-height: 900px;
+  width: 100%;
+  height: 85%;
+  padding: 2rem;
+  padding-top: 0.5rem;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.2);
+  border-radius: var(--border-radius);
+  background: #ffffff;
+  font: 500 1rem 'Quicksand', sans-serif;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top__buttons{
+  margin-left: auto;
+  font-weight: bold;
+  display:flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  width: 100%;
+}
+
+.button__back{
+  width: 8rem;
+  margin-left: 1rem;
+  padding: 0.6rem 1rem;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__back:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__back:active{
+  transform: scale(0.98);
+}
+
+.text__question{
+  font-weight: bold;
+  font-size: 1.2rem;
+  width: 100%;
+  text-align: justify;
+}
+
+.button__answer{
+  text-align: justify;
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #000000;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-gray);
+}
+
+.button__answer:hover{
+  background: var(--color-gray-dark);
+}
+
+.button__answer:active{
+  transform: scale(0.98);
+}
+
+.button__answer-selected{
+  text-align: justify;
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #000000;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-selected);
+}
+
+.button__answer-selected:hover{
+  background: var(--color-selected-dark);
+}
+
+.button__answer-selected:active{
+  transform: scale(0.98);
+}
+
+.button__answer-correct{
+  text-align: justify;
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-correct);
+}
+
+.button__answer-correct:hover{
+  background: var(--color-correct-dark);
+}
+
+.button__answer-correct:active{
+  transform: scale(0.98);
+}
+
+.button__answer-wrong{
+  text-align: justify;
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-wrong);
+}
+
+.button__answer-wrong:hover{
+  background: var(--color-wrong-dark);
+}
+
+.button__answer-wrong:active{
+  transform: scale(0.98);
+}
+
+.button__submit{
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__submit:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__submit:active{
+  transform: scale(0.98);
+}
+
+.button__next{
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-primary);
+}
+
+.button__next:hover{
+  background: var(--color-primary-dark);
+}
+
+.button__next:active{
+  transform: scale(0.98);
+}
+
+.page__title{
+  font-size: 3rem;
+  text-align: center;
+}
+
+.image__quiz{
+  display: block;
+  width: 50%;
+  height: auto;
+  margin-bottom: 2rem;
+}
+
+/*font: 500 1rem 'Quicksand', sans-serif;*/
+.hidden{
+  display: none;
+}

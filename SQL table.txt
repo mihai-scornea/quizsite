@@ -1,0 +1,15 @@
+CREATE TABLE users(
+	id INT NOT NULL AUTO_INCREMENT,
+	username VARCHAR(30) NOT NULL,
+	password VARCHAR(255) NOT NULL,
+	PRIMARY KEY(id)
+)
+
+
+CREATE TABLE testresults(
+	id INT NOT NULL AUTO_INCREMENT,
+	user_id INT,
+	grade INT,
+	PRIMARY KEY(id),
+	FOREIGN KEY(user_id) REFERENCES users(id)
+)
